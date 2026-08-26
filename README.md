@@ -6,4 +6,3 @@
   </a>
 </p>
 
-Email: shini.dev@gmail.com
